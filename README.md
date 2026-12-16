@@ -1,8 +1,20 @@
 # Duelo Andino
 
-**Lógica de Programación · Aprendizaje Autónomo 2**
+**Proyecto integrador de Lógica de Programación · UIDE · 15 de diciembre de 2026**
 
-Duelo Andino es un juego de paletas para dos personas que comparten un teclado. Gana quien alcanza cinco puntos o más. En una de mis pruebas el marcador terminó **6–4**. Ese resultado explica una de las decisiones más importantes del programa: una jugada puede valer dos puntos.
+Walter Steve Carrión Guerra · Ingeniería en Ciberseguridad · Trabajo individual
+
+El objetivo es usar funciones, condiciones y ciclos para simular una partida entre dos jugadores.
+
+[Informe PDF](Informe_UIDE.pdf) · [Word](Informe_UIDE.docx) · [Presentación](Exposicion_UIDE.pptx) · [Video](Demo.avi) · [Casos de uso](Casos.png) · [Arquitectura](Arquitectura.png)
+
+## Unidad 4 y verificación
+
+Descarga el repositorio completo. Mantén [mejora.py](mejora.py) junto a juego.py. El juego usa la función pura premio para calcular los puntos sin cambiar el marcador. Ejecuta `python mejora.py` para aplicar la función a cuatro alturas con map y `python pruebas.py` para repetir nueve comprobaciones. El video con entradas simuladas termina 0–5. La prueba automática del 6–4 parte de un empate preparado.
+
+## Aprendizaje autónomo 2
+
+Duelo Andino es un juego de paletas para dos personas que comparten un teclado. Gana quien alcanza cinco puntos o más. En una prueba con empate preparado el marcador terminó **6–4**. Ese resultado explica una de las decisiones más importantes del programa: una jugada puede valer dos puntos.
 
 [Primer avance](avance.py) · [Juego completo](juego.py) · [Ocho flujogramas](Flujogramas_Duelo_Andino.md)
 
@@ -81,4 +93,5 @@ flowchart TD
 El problema que más me ayudó a entender los condicionales fue el de la puntuación. Una pelota puede salir sin tocar la paleta. Por eso el cálculo del punto debe funcionar incluso cuando no hay colisión. El resultado 6–4 también me enseñó a probar qué pasa cuando un contador supera el límite.
 
 Queda abierta una pregunta: ¿la zona dorada cambia la forma de defender? Para comprobarlo jugaría varias partidas con las mismas personas, alternaría las dos reglas y compararía cuántas veces la pelota sale por el centro.
+
 

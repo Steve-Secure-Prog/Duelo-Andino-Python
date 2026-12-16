@@ -1,3 +1,4 @@
+from mejora import premio
 import tkinter as tk
 print("Bienvenido a Duelo Andino")
 ventana = tk.Tk() #Crear la ventana principal
@@ -75,9 +76,8 @@ def mover_pelota():
     posicion1 = campo.coords(jugador1) 
     posicion2 = campo.coords(jugador2)  
     centro_y = (posicion_pelota[1] + posicion_pelota[3]) / 2 # Calcular el centro de la pelota en el eje y
-    valor_punto = 1 # Determinar el valor del punto
-    if modo_dorado and zona_inicio <= centro_y <= zona_final: # Verificar si la pelota está en la zona dorada
-        valor_punto = 2 # Determinar el valor del punto si la pelota está en la zona dorada
+    # La misma regla se aplica a los dos lados de la cancha.
+    valor_punto = premio(centro_y, modo_dorado, zona_inicio, zona_final)
     if posicion_pelota[1] <= 0 or posicion_pelota[3] >= 440: # Rebote superior e inferior
         velocidad_y = -velocidad_y # Cambiar la dirección de la pelota en el eje y
     if (velocidad_x < 0 and
